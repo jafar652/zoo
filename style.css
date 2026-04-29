@@ -1,0 +1,34 @@
+body {
+  background-color: #2f5f5b;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  background-color: #4b1d1d;
+  color: white;
+  padding: 15px 30px;
+  width: fit-content;
+  margin: 30px auto;
+  border-radius: 5px;
+}
+
+.outer {
+  border: 5px solid red;
+  padding: 20px;
+  width: 70%;
+  margin: 0 auto;
+}
+
+.inner {
+  background-color: black;
+  padding: 30px;
+}
+
+.box {
+  background-color: #2ed1b0;
+  padding: 20px;
+  margin-bottom: 30px;
+  color: black;
+  font-size: 16px;
+}
